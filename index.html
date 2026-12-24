@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For 雨晴学姐 · Merry Christmas</title>
+<style>
+  body { background: #1a2a4f; color: #f5e6c8; text-align: center; padding-top: 50px; font-family: sans-serif; }
+  .gift { cursor: pointer; font-size: 24px; margin-bottom: 30px; }
+  #player { display: none; }
+  iframe { width: 90vw; max-width: 640px; aspect-ratio: 16/9; border-radius: 12px; border: none; }
+  .msg { margin-top: 20px; font-size: 16px; line-height: 1.8; }
+</style>
+</head>
+<body>
+
+<div class="gift" id="gift" onclick="openGift()">🎁 点击拆开礼物</div>
+
+<div id="player">
+  <!-- <iframe src="https://player.bilibili.com/player.html?isOutside=true&aid=116137375370417&bvid=BV164Akz1EVb&cid=36308781367&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe> -->
+  你的B站iframe代码粘贴到这里
+  <div class="msg">
+    ♪ 天空之城 · Castle in the Sky ♪<br>
+    Merry Christmas 🎄
+  </div>
+</div>
+
+<script>
+function openGift() {
+  document.getElementById('gift').style.display = 'none';
+  document.getElementById('player').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
